@@ -1,3 +1,5 @@
+> **Archived.** This sample is no longer maintained. A compiled `bin/Debug` config file containing an Azure Storage key was flagged by GitHub secret scanning and removed; see commit history for details.
+
 # Termlicensing
 
 Copyright (c) Autodesk, Inc. All rights reserved
